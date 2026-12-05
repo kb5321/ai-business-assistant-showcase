@@ -33,6 +33,9 @@ This repository serves as a public technical showcase of the system's architectu
 - [Software Architecture](docs/architecture.md)
 - [System Architecture Diagrams](diagrams/system-architecture.md)
 
+## Application Showcase
+
+[View Application Screenshots](screenshots/README.md)
 ## Research Interests
 
 - AI-assisted software engineering
