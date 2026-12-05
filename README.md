@@ -31,6 +31,7 @@ This repository serves as a public technical showcase of the system's architectu
 ## Technical Documentation
 
 - [Software Architecture](docs/architecture.md)
+- [System Architecture Diagrams](diagrams/system-architecture.md)
 
 ## Research Interests
 
