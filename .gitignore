@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
