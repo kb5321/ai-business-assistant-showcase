@@ -28,6 +28,10 @@ This repository serves as a public technical showcase of the system's architectu
 - Automated testing
 - Cloud deployment and CI/CD
 
+## Technical Documentation
+
+- [Software Architecture](docs/architecture.md)
+
 ## Research Interests
 
 - AI-assisted software engineering
