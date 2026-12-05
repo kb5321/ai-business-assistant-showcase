@@ -36,6 +36,11 @@ This repository serves as a public technical showcase of the system's architectu
 ## Application Showcase
 
 [View Application Screenshots](screenshots/README.md)
+
+## Selected Code Samples
+
+[Explore Software Engineering Code Samples](code-samples/README.md)
+
 ## Research Interests
 
 - AI-assisted software engineering
