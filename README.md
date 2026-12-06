@@ -49,6 +49,8 @@ This repository serves as a public technical showcase of the system's architectu
 - Software quality and maintainability
 - Developer productivity and software comprehension
 
+[Explore Academic Research Interests and Directions](research/README.md)
+
 ## Repository Purpose
 
 This repository provides selected technical documentation, architecture diagrams, screenshots, and code examples.
